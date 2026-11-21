@@ -1,0 +1,1 @@
+Redirect: https://github.com/ericwasepic127/supy3/wiki/
